@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Page</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: linear-gradient(135deg);
+                margin: 0;
+                padding: 0;
+            }
+
+            .registration-form {
+                width: 400px;
+                margin: 60px auto;
+                background: #fff;
+                padding: 25px 30px;
+                border-radius: 12px;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            }
+
+            .registration-form h2 {
+                text-align: center;
+                margin-bottom: 20px;
+                color: #333;
+            }
+
+            label,p {
+                display:inline-block;
+                margin-top: 12px;
+                font-weight: bold;
+                color: #444;
+            }
+            label[for="male"],label[for="female"],label[for="other"]{
+                font-weight: normal;
+            }
+
+            span {
+                color: red;
+            }
+
+            input, textarea {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+                outline: none;
+                transition: 0.3s;
+            }
+
+            input:focus, textarea:focus {
+                border-color: #2575fc;
+                box-shadow: 0 0 5px rgba(37,117,252,0.5);
+            }
+
+            textarea {
+                resize: none;
+                height: 80px;
+            }
+
+            /* Gender section */
+            input[type="radio"] {
+                width: auto;
+                margin-top: 10px;
+            }
+
+            /* Buttons */
+            input[type="submit"], input[type="reset"] {
+                width: 48%;
+                margin-top: 20px;
+                padding: 10px;
+                border: none;
+                border-radius: 6px;
+                cursor: pointer;
+                font-size: 16px;
+                transition: 0.3s;
+            }
+
+            input[type="submit"] {
+                background-color: #2575fc;
+                color: white;
+            }
+
+            input[type="submit"]:hover {
+                background-color: #1a5ed9;
+            }
+
+            input[type="reset"] {
+                background-color: #ddd;
+            }
+
+            input[type="reset"]:hover {
+                background-color: #bbb;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="registration-form">
+            <h2>Registration Form</h2>
+            <form>
+                <!--Name-->
+                <label>Full Name </label><span> *</span>
+                <input type="text" name="fullname" placeholder="Enter your full name" required><br>
+                
+                <!--EMail-->
+                <label>Email Id </label><span> *</span>
+                <input type="email" name="email" placeholder="Enter your email id" required><br>
+
+                <!--Phone Number-->
+                <label>Phone Number </label><span> *</span>
+                <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="Enter your phone number" required><br>
+                
+                <!--Date of Birth-->
+                <label>Date of Birth</label>
+                <input type="date" name="date of birth" required><br><br>
+
+                <!--Gender-->
+                <p>Gender</p>
+                <input type="radio" id="male" name="gender" value="male" required><label for="male">Male</label> &nbsp;
+                <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label> &nbsp;
+                <input type="radio" id="other" name="gender" value="other"><label for="other">Other</label>
+                <br><br>
+
+                <!--Address-->
+                <label for="address">Address </label><span> *</span>
+                <textarea id="address"  name="address" placeholder="Enter full address" required></textarea><br>
+
+                <!--Submit-->
+                <input type="submit">&nbsp;&nbsp;
+                <!--reset-->
+                <input type="reset">
+            </form>
+        </div>
+    </body>
+</html>
